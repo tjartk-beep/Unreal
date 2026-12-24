@@ -1,0 +1,46 @@
+# Unreal Engine 5 project at the repository root or one folder below it.
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/*/Binaries/
+/*/DerivedDataCache/
+/*/Intermediate/
+/*/Saved/
+
+# Plugin build intermediates. Keep prebuilt plugin binaries available to Git.
+**/Plugins/**/Intermediate/
+
+# Do not hide assets that happen to share the names of generated folders.
+!**/Content/**/
+
+# Local IDE state and generated project files
+.vs/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.xcodeproj/
+*.xcworkspace/
+*.DotSettings.user
+compile_commands.json
+
+# Local OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment files and signing keys
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.keystore
+*.jks
+*.mobileprovision
