@@ -1,0 +1,27 @@
+# Detect text automatically. Keep platform scripts usable on checkout.
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Unreal packages and bulk data must never be merged or normalized as text.
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary
+*.uptnl binary
+*.ucas binary
+*.utoc binary
+*.pak binary
+
+# Binary art and audio sources
+*.fbx binary
+*.glb binary
+*.blend binary
+*.psd binary
+*.tga binary
+*.exr binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.ogg binary
